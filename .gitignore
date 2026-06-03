@@ -1,0 +1,39 @@
+# KiCad backup files
+*.bak
+*.bck
+*-backup
+*-backups
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*_save.*
+
+# Temporary and autosave files
+*~
+_autosave-*
+*.tmp
+*.000
+\#*\#
+*.kicad_prl  # Local project settings (layers, filters)
+
+# Generated files (do not version these)
+*.net        # Netlists
+*.dsn        # Autorouter files
+*.cmp        # Component association
+*.pos        # Placement files
+*.rpt        # Reports
+*.log        # Log files
+
+# Manufacturing outputs (Gerbers, Drill files, BOMs)
+*.gbr
+*.gbl
+*.gts
+*.gtl
+*.drl
+*.csv
+*.xml
+*.pdf
+*.html
+
+# Cache files
+fp-info-cache
+*-cache.lib   .history/
